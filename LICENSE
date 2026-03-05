@@ -1,0 +1,53 @@
+Functional Source License, Version 1.1
+
+This license governs use of the accompanying software. If you use the software, you
+accept this license. If you do not accept the license, do not use the software.
+
+1. Definitions
+
+The terms "reproduce," "reproduction," "derivative works," and "distribution" have
+the same meaning here as under U.S. copyright law.
+
+"You" means the licensee of the software.
+
+"Your company" means the company you worked for when you downloaded the software.
+
+"Reference use" means use of the software (in source or object form) solely to
+extract concepts and ideas or for your internal activities such as testing,
+debugging, or analyzing the software, or modifications of it.
+
+"Non-compete use" means use of the software (in source or object form) other than
+Reference use, provided that your use does not compete with the products or services
+of Context Router Inc.
+
+"Products or services of Context Router Inc" means products or services that
+Context Router Inc offers for a fee, including any hosted products or services.
+
+2. Grant of Rights
+
+Subject to the limitations below, you are granted a non-exclusive, worldwide,
+royalty-free license to use, reproduce, make derivative works of, and distribute
+the software in source or object form, under the copyright and patent rights of
+Context Router Inc.
+
+3. Limitations
+
+Your license is limited to Reference use and Non-compete use.
+
+You may not use the software in a way that competes with the products or services
+of Context Router Inc.
+
+4. Change of License
+
+On the second anniversary of the date of a specific release of the software, the
+license for that release changes to the Apache License, Version 2.0, as published
+by the Apache Software Foundation.
+
+5. No Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT
+HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

@@ -1,0 +1,17 @@
+{
+    "name": "@context-router/mcp-server-ce",
+    "version": "0.1.0-ce",
+    "description": "Context Router CE MCP Server for IDEs",
+    "main": "src/index.ts",
+    "bin": {
+        "cr-mcp-ce": "./src/index.ts"
+    },
+    "scripts": {
+        "build": "bun build ./src/index.ts --target=node --outfile=dist/index.js",
+        "start": "bun run src/index.ts",
+        "init": "bun run src/index.ts --init"
+    },
+    "dependencies": {
+        "@modelcontextprotocol/sdk": "^1.4.1"
+    }
+}

@@ -1,0 +1,37 @@
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_DB: ${POSTGRES_DB:-context_router_ce}
+    ports:
+      - "54322:5432"
+    volumes:
+      - db_data:/var/lib/postgresql/data
+      - ./supabase/migrations:/docker-entrypoint-initdb.d/
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-postgres} -d ${POSTGRES_DB:-context_router_ce}" ]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  proxy:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3700:3700"
+    environment:
+      - CR_MASTER_KEY=${CR_MASTER_KEY:-change_me_to_a_secure_key}
+      - DATABASE_URL=postgresql://${POSTGRES_USER:-postgres}:${POSTGRES_PASSWORD:-postgres}@db:5432/${POSTGRES_DB:-context_router_ce}
+      - VOYAGE_AI_API_KEY=${VOYAGE_AI_API_KEY}
+      - UPSTREAM_LLM_API_KEY=${UPSTREAM_LLM_API_KEY}
+      - UPSTREAM_LLM_BASE_URL=${UPSTREAM_LLM_BASE_URL:-https://api.openai.com/v1}
+      - ENRICHMENT_API_KEY=${ENRICHMENT_API_KEY:-$UPSTREAM_LLM_API_KEY}
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  db_data:

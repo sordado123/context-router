@@ -1,0 +1,23 @@
+{
+    "name": "context-router-ce",
+    "version": "1.0.0",
+    "description": "Context Router Community Edition - Open-core local persistent memory proxy for LLMs",
+    "main": "src/index.ts",
+    "scripts": {
+        "start": "bun run src/index.ts",
+        "dev": "bun run --watch src/index.ts",
+        "db:push": "docker compose exec -T db psql -U postgres -d context_router_ce < ./supabase/migrations/00001_ce_schema.sql",
+        "test": "bun test"
+    },
+    "dependencies": {
+        "hono": "^4.0.0",
+        "postgres": "^3.4.4",
+        "tiktoken": "^1.0.12",
+        "zod": "^3.22.4"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "@types/pg": "^8.11.0",
+        "typescript": "^5.0.0"
+    }
+}

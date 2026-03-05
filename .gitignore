@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+packages/*/node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Build
+dist/
+*.tsbuildinfo
+
+# Debug & temp files
+db_logs.txt
+temp_out.txt
+test_results.txt
+tests_output.txt
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Bun
+bun.lockb
